@@ -8,7 +8,7 @@ const BestProduct = () => {
       <div className="best-product-grid">
         <div className="best-product-image">
           <img
-            src="https://images.unsplash.com/photo-1593482892290-f54927ae1bb4?q=80&w=500&h=600"
+            src="image2.png"
             alt="Divi - Small And Best O2 Plants For Interiors"
             loading="lazy"
           />
